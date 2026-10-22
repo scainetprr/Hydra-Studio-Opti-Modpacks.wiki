@@ -1,6 +1,6 @@
 # Changelog
 
-Versioning: `pack version` (1.x.y) is independent of Minecraft versions — each pack release builds **all 24 game versions** (1.20 → 26.3).
+Versioning for **Hydra OptiPack**: `pack version` (1.x.y) is independent of Minecraft versions — each pack release builds **all 24 game versions** (1.20 → 26.3).
 
 ## v1.2.1 — dependency hotfix (2026-10-22)
 

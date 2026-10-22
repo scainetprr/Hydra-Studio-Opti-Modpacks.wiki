@@ -1,6 +1,6 @@
 # Installation
 
-Hydra Studio Opti is distributed as a **Modrinth mrpack** per Minecraft version. The easiest path is the Modrinth App; a fully manual path is documented below for launcher users (Prism, MultiMC, HMCL, etc.).
+Hydra OptiPack is distributed as a **Modrinth mrpack** per Minecraft version. The easiest path is the Modrinth App; a fully manual path is documented below for launcher users (Prism, MultiMC, HMCL, etc.).
 
 ## Requirements
 
@@ -15,7 +15,7 @@ Hydra Studio Opti is distributed as a **Modrinth mrpack** per Minecraft version.
 
 ## Method 1 — Modrinth App (recommended)
 
-1. Open the [**Hydra Studio Opti** project on Modrinth](https://modrinth.com/modpack/hydra-studio-opti-modpack).
+1. Open the [**Hydra OptiPack** project on Modrinth](https://modrinth.com/modpack/hydra-studio-opti-modpack).
 2. Click **Install** and choose the **Modrinth App**. The App will open the pack page.
 3. Pick the Minecraft version you play on (all 24 are listed under Versions) and click **Install**.
 4. Press **Play**. The App creates a dedicated instance — your existing instances and `.minecraft` are untouched.

@@ -1,6 +1,6 @@
 # Mods
 
-Hydra Studio Opti v1.2.1 ships **53–69 mods per Minecraft version** (depending on the version), all Fabric, all verified against the Modrinth availability matrix. The core set is **consistent across all 24 versions** — Sodium, Lithium, C2ME, EntityCulling, ImmediatelyFast, Krypton, VMP, ServerCore, Dynamic FPS, Spark… are everywhere. A handful of mods are omitted on specific versions when **no Fabric build exists** for that Minecraft version (documented in [[#Documented exceptions]]).
+Hydra OptiPack v1.2.1 ships **53–69 mods per Minecraft version** (depending on the version), all Fabric, all verified against the Modrinth availability matrix. The core set is **consistent across all 24 versions** — Sodium, Lithium, C2ME, EntityCulling, ImmediatelyFast, Krypton, VMP, ServerCore, Dynamic FPS, Spark… are everywhere. A handful of mods are omitted on specific versions when **no Fabric build exists** for that Minecraft version (documented in [[#Documented exceptions]]).
 
 Exact jars vary per version; below is the **full set (grouped by purpose)**, with representative versions from the 1.21 / 26.3 builds. Your `overrides/modlist.txt` inside the pack has the exact list for *your* version.
 

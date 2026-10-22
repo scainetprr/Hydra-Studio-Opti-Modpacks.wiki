@@ -27,7 +27,7 @@ Treat these as order-of-magnitude anchors, not guarantees — driver, Java versi
 Found a hardware combo we haven't tested? Post a report — on [Discord](https://discord.gg/dkZpFtXXCj) or as a GitHub [discussion/issue](https://github.com/scainetprr/Hydra-Studio-Opti-Modpacks/issues) — using this template:
 
 ```markdown
-### Hydra Opti performance report
+### Hydra OptiPack performance report
 
 - **CPU:**            e.g. AMD Ryzen 5 5600G
 - **GPU:**            e.g. Radeon RX Vega 8 (integrated)

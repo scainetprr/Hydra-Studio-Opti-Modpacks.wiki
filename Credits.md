@@ -2,7 +2,7 @@
 
 ## The modpack
 
-**Hydra Studio Opti** is developed by **Hydra Studio** & **HyperHard Network**.
+**Hydra OptiPack** is developed by **Hydra Studio** & **HyperHard Network**.
 
 * License: **MIT**
 * Repository: [github.com/scainetprr/Hydra-Studio-Opti-Modpacks](https://github.com/scainetprr/Hydra-Studio-Opti-Modpacks)

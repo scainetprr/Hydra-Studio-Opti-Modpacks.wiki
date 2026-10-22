@@ -1,4 +1,4 @@
-# Hydra Studio Opti
+# Hydra OptiPack
 
 **A Fabric performance modpack by Hydra Studio & HyperHard Network.**
 24 Minecraft versions — from **1.20** all the way to **26.3** — one consistent, dependency-closed, crash-free optimization set.
@@ -7,7 +7,7 @@
 
 ## What is it?
 
-Hydra Studio Opti is a **client-side performance modpack** for the Fabric loader. It replaces the vanilla rendering pipeline (via Sodium), the game logic hotspots (via Lithium and friends), memory usage (via FerriteCore), chunk generation (via C2ME) and networking (via Krypton/VMP) — while keeping the vanilla look and feel, and staying **server-friendly** (no client-only cheat, works on vanilla and Fabric servers).
+Hydra OptiPack is a **client-side performance modpack** for the Fabric loader. It replaces the vanilla rendering pipeline (via Sodium), the game logic hotspots (via Lithium and friends), memory usage (via FerriteCore), chunk generation (via C2ME) and networking (via Krypton/VMP) — while keeping the vanilla look and feel, and staying **server-friendly** (no client-only cheat, works on vanilla and Fabric servers).
 
 * **Modrinth project:** [hydra-studio-opti-modpack](https://modrinth.com/modpack/hydra-studio-opti-modpack) (`1Zyzx84h`)
 * **GitHub repository:** [scainetprr/Hydra-Studio-Opti-Modpacks](https://github.com/scainetprr/Hydra-Studio-Opti-Modpacks)
