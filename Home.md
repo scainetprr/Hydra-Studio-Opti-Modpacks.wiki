@@ -11,7 +11,7 @@ Hydra OptiPack is a **client-side performance modpack** for the Fabric loader. I
 
 * **Modrinth project:** [hydra-studio-opti-modpack](https://modrinth.com/modpack/hydra-studio-opti-modpack) (`1Zyzx84h`)
 * **GitHub repository:** [scainetprr/Hydra-Studio-Opti-Modpacks](https://github.com/scainetprr/Hydra-Studio-Opti-Modpacks)
-* **Current version:** **1.2.1** (hotfix; MIT license)
+* **Current version:** **1.2.2** (hotfix; MIT license)
 * **Loader:** Fabric only (each pack ships its own loader requirements — see [[Installation]])
 
 ## Key features
@@ -39,7 +39,7 @@ On an **Athlon Silver 3050U** (integrated Radeon graphics, the kind of laptop th
 | [[Hardware]] | Minimum / recommended / ideal tiers |
 | [[Troubleshooting]] | Common errors, log collection, fixes |
 | [[FAQ]] | Frequently asked questions |
-| [[Changelog]] | v1.1.1 → v1.2.0 → v1.2.1 history |
+| [[Changelog]] | v1.1.1 → v1.2.0 → v1.2.1 → v1.2.2 history |
 | [[Credits]] | License, mod authors, community credits |
 
 ## Quick links

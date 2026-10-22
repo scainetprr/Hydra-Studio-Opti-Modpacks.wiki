@@ -2,6 +2,14 @@
 
 Versioning for **Hydra OptiPack**: `pack version` (1.x.y) is independent of Minecraft versions — each pack release builds **all 24 game versions** (1.20 → 26.3).
 
+## v1.2.2 — renombrado, config horneada y FPS sin límite (2026-10-22)
+
+* **Renombrado a Hydra OptiPack**: el pack pasa a llamarse **Hydra OptiPack** en Modrinth, GitHub, wiki y README. Licencia MIT mantenida.
+* **Configuración horneada**: `options.txt` optimizado incluido en cada build (render distance 8, gráficos rápidos, nubes off, partículas mínimas, **FPS sin límite**), listo para jugar sin ajustes. Config Manager preserva los ajustes del usuario al actualizar.
+* **FPS sin límite (unlimited FPS)**: se elimina cualquier tope de FPS del perfil horneado.
+* **Versiones viejas eliminadas de Modrinth**: v1.2.0 y v1.2.1 fueron retiradas de Modrinth; solo queda publicada la actual **v1.2.2** en las 24 versiones (1.20 → 26.3).
+* Los 24 builds se espejan en el repositorio como `MC-<version>/Hydra-OptiPack-<version>.zip` junto a su `modlist.txt`.
+
 ## v1.2.1 — dependency hotfix (2026-10-22)
 
 Fixes crashes caused by missing required libraries in v1.2.0 (mrpacks don't auto-resolve dependencies the way launchers do when installing loose mods).
