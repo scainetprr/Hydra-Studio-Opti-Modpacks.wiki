@@ -2,6 +2,15 @@
 
 Versioning for **Hydra OptiPack**: `pack version` (1.x.y) is independent of Minecraft versions — each pack release builds **all 24 game versions** (1.20 → 26.3).
 
+## v1.2.3 — máximo FPS, config horneada y versiones viejas eliminadas (2026-10-22)
+
+* **Máximo FPS:** **Sodium**, **Lithium**, **Continuity**, **Starlight**, **LazyDFU**, **Smooth Boot** y **BetterFPS** añadidos al core de máximo rendimiento de todas las versiones.
+* **Configuración horneada:** `options.txt` optimizado incluido en cada build (render distance 8, gráficos rápidos, nubes desactivadas, partículas mínimas y **FPS sin límite**), listo para jugar sin ajustes. Config Manager preserva los ajustes del usuario al actualizar.
+* **FPS sin límite:** se elimina cualquier tope de FPS del perfil horneado para exprimir el hardware disponible.
+* **Versiones antiguas eliminadas de Modrinth:** v1.1.1, v1.2.0, v1.2.1 y v1.2.2 fueron retiradas de Modrinth por tener optimizaciones inferiores; solo queda publicada la actual **v1.2.3** en las 24 versiones (1.20 → 26.3).
+* **Cierre de dependencias verificado en las 24 versiones:** cada build inicia sin pantalla de "dependencia faltante".
+* Los 24 builds se espejan en el repositorio como `MC-<version>/Hydra-OptiPack-<version>.zip` junto a su `modlist.txt`.
+
 ## v1.2.2 — renombrado, config horneada y FPS sin límite (2026-10-22)
 
 * **Renombrado a Hydra OptiPack**: el pack pasa a llamarse **Hydra OptiPack** en Modrinth, GitHub, wiki y README. Licencia MIT mantenida.
