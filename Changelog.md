@@ -2,6 +2,15 @@
 
 Versioning for **Hydra OptiPack**: `pack version` (1.x.y) is independent of Minecraft versions — each pack release builds **all 24 game versions** (1.20 → 26.3).
 
+## v1.2.4 — Cull Leaves, configuración al límite y versiones viejas eliminadas (2026-10-22)
+
+* **Cull Leaves en MC 1.21.11:** añadido en 20 de las 24 versiones (las 1.20.x carecen de build de Fabric).
+* **Configuración al límite:** `entityShadows` desactivado, FPS sin límite (1000), `guiScale` AUTO, 8 chunks de distancia de render, nubes desactivadas, partículas reducidas, iluminación suave desactivada, mipmap 0.
+* **Mods de máximo FPS:** Sodium, Lithium, Continuity, Starlight, LazyDFU, Smooth Boot, BetterFPS, FerriteCore, Cull Leaves, More Culling, Dynamic FPS y Krypton en el core de todas las versiones.
+* **Cierre de dependencias verificado en las 24 versiones:** cada build inicia sin pantalla de "dependencia faltante".
+* **Versiones antiguas eliminadas de Modrinth:** solo queda publicada la actual **v1.2.4** en las 24 versiones (1.20 → 26.3).
+* Los 24 builds se espejan en el repositorio como `MC-<version>/Hydra-OptiPack-<version>.zip` junto a su `modlist.txt`.
+
 ## v1.2.3 — máximo FPS, config horneada y versiones viejas eliminadas (2026-10-22)
 
 * **Máximo FPS:** **Sodium**, **Lithium**, **Continuity**, **Starlight**, **LazyDFU**, **Smooth Boot** y **BetterFPS** añadidos al core de máximo rendimiento de todas las versiones.
